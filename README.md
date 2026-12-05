@@ -17,7 +17,6 @@ I build clean, responsive websites and full-stack applications.
 ---
 
 ## 🚀 Featured Projects
-- **Future Finders — Course Management System** — A React-based platform with multi-page routing, live fee calculation, and an admin dashboard. *(In development)*
 - **[Bharat Seva Charitable Trust](https://bharatsevacharitabletrust.com)** — Live freelance project for a charitable organization.
 - **[E-commerce Website](https://ecomreactweb1.netlify.app/)** — A training project built with React.js.
 
